@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You — Play To Unlock</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Caveat:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- fun.css and fun.js must be in the same folder as this file -->
+<link rel="stylesheet" href="fun.css">
+</head>
+
+<body>
+
+<div class="grain"></div>
+
+<!-- CURTAIN -->
+<div id="curtain-wrap">
+
+  <div class="panel left"><div class="valance"></div></div>
+  <div class="panel right"><div class="valance"></div></div>
+
+  <div class="stage-content">
+    <div class="marquee-label">A Private Screening, Just For You</div>
+    <h1 class="now-showing">Now Showing</h1>
+    <p class="starring" id="starring"></p>
+
+    <div class="countdown">
+      <div class="count-box"><span class="count-num" id="cd-days">00</span><span class="count-lbl">Days</span></div>
+      <div class="count-box"><span class="count-num" id="cd-hours">00</span><span class="count-lbl">Hrs</span></div>
+      <div class="count-box"><span class="count-num" id="cd-mins">00</span><span class="count-lbl">Min</span></div>
+      <div class="count-box"><span class="count-num" id="cd-secs">00</span><span class="count-lbl">Sec</span></div>
+    </div>
+
+    <button class="enter-btn" id="openBtn">Open the Curtains</button>
+    <div class="ticket-note" id="ticketNote">Play 6 little reels to unlock your surprise</div>
+  </div>
+</div>
+
+<header class="progress" id="progress" hidden>
+  <div class="track"><div class="bar" id="bar"></div></div>
+  <span class="step-label" id="stepLabel"></span>
+</header>
+
+<main id="stage"></main>
+
+<canvas id="confetti"></canvas>
+
+<script src="fun.js"></script>
+</body>
+</html>
